@@ -1,0 +1,299 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KIGNEL | Boutique officielle</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #071b3a;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+header {
+  background: linear-gradient(135deg, #071b3a, #17477d);
+  padding: 35px 15px;
+}
+
+.logo {
+  width: 180px;
+  max-width: 80%;
+}
+
+header h1 {
+  font-size: 42px;
+  letter-spacing: 5px;
+  margin-bottom: 8px;
+}
+
+header p {
+  font-size: 18px;
+}
+
+nav {
+  background: #0b2852;
+  padding: 18px 10px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 8px;
+  display: inline-block;
+}
+
+nav a:hover {
+  color: #8dc5ff;
+}
+
+section {
+  padding: 45px 15px;
+}
+
+h2 {
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+
+.intro {
+  max-width: 750px;
+  margin: auto;
+  line-height: 1.7;
+}
+
+.produits {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 22px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.article {
+  background: white;
+  color: #071b3a;
+  width: 230px;
+  padding: 15px;
+  border-radius: 14px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.article:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.3);
+}
+
+.article img {
+  width: 100%;
+  border-radius: 9px;
+}
+
+.prix {
+  font-size: 19px;
+  font-weight: bold;
+}
+
+.galerie img {
+  width: 90%;
+  max-width: 750px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}
+
+.bouton {
+  display: inline-block;
+  background: white;
+  color: #071b3a;
+  padding: 14px 25px;
+  border-radius: 9px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 15px;
+  transition: 0.3s;
+}
+
+.bouton:hover {
+  background: #8dc5ff;
+  transform: scale(1.04);
+}
+
+#apropos, #mission {
+  background: #0b2852;
+}
+
+footer {
+  background: #041329;
+  padding: 25px;
+  line-height: 1.7;
+}
+
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 32px;
+  }
+
+  nav a {
+    margin: 7px 5px;
+    font-size: 14px;
+  }
+
+  .article {
+    width: 85%;
+    max-width: 300px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header id="accueil">
+  <img class="logo"
+  src="https://i.ibb.co/0jnFCYtb/kignel-png.png"
+  alt="Logo KIGNEL">
+
+  <h1>KIGNEL</h1>
+  <p>Le style qui te ressemble.</p>
+</header>
+
+<nav>
+  <a href="#accueil">Accueil</a>
+  <a href="#articles">Boutique</a>
+  <a href="#galerie">Galerie</a>
+  <a href="#apropos">À propos</a>
+  <a href="#mission">Notre mission</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section>
+  <div class="intro">
+    <h2>Bienvenue chez KIGNEL</h2>
+    <p>
+      Découvre notre univers et notre collection
+      de vêtements en coton.
+      KIGNEL, une identité, un style.
+    </p>
+    <a class="bouton" href="#articles">Découvrir la collection</a>
+  </div>
+</section>
+
+<section id="articles">
+  <h2>Notre collection</h2>
+
+  <div class="produits">
+
+    <div class="article">
+      <img src="https://placehold.co/250x250/071b3a/ffffff?text=KIGNEL+BLEU" alt="T-shirt bleu">
+      <h3>T-shirt bleu</h3>
+      <p class="prix">5 000 FCFA</p>
+    </div>
+
+    <div class="article">
+      <img src="https://placehold.co/250x250/eeeeee/071b3a?text=KIGNEL+BLANC" alt="T-shirt blanc">
+      <h3>T-shirt blanc</h3>
+      <p class="prix">5 000 FCFA</p>
+    </div>
+
+    <div class="article">
+      <img src="https://placehold.co/250x250/111111/ffffff?text=KIGNEL+NOIR" alt="T-shirt noir">
+      <h3>T-shirt noir</h3>
+      <p class="prix">5 000 FCFA</p>
+    </div>
+
+    <div class="article">
+      <img src="https://placehold.co/250x250/ff69b4/ffffff?text=KIGNEL+ROSE" alt="T-shirt rose">
+      <h3>T-shirt rose</h3>
+      <p class="prix">5 000 FCFA</p>
+    </div>
+
+    <div class="article">
+      <img src="https://placehold.co/250x250/008000/ffffff?text=KIGNEL+VERT" alt="T-shirt vert">
+      <h3>T-shirt vert</h3>
+      <p class="prix">5 000 FCFA</p>
+    </div>
+
+    <div class="article">
+      <img src="https://placehold.co/250x250/cc2222/ffffff?text=KIGNEL+ROUGE" alt="T-shirt rouge">
+      <h3>T-shirt rouge</h3>
+      <p class="prix">5 000 FCFA</p>
+    </div>
+
+    <div class="article">
+      <img src="https://placehold.co/250x250/888888/ffffff?text=KIGNEL+GRIS" alt="T-shirt gris">
+      <h3>T-shirt gris</h3>
+      <p class="prix">5 000 FCFA</p>
+    </div>
+
+    <div class="article">
+      <img src="https://placehold.co/250x250/795548/ffffff?text=KIGNEL+MARRON" alt="T-shirt marron">
+      <h3>T-shirt marron</h3>
+      <p class="prix">5 000 FCFA</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="galerie" class="galerie">
+  <h2>Galerie KIGNEL</h2>
+
+  <img
+  src="https://i.ibb.co/Y7KCvch6/Image-Chat-GPT-16-d-c-2026-17-43-42.png"
+  alt="Présentation de la collection KIGNEL">
+
+  <p>Notre style, notre identité.</p>
+</section>
+
+<section id="apropos">
+  <h2>À propos de KIGNEL</h2>
+  <p>
+    KIGNEL est une marque de vêtements
+    qui met en avant un style simple et élégant.
+  </p>
+</section>
+
+<section id="mission">
+  <h2>Notre mission</h2>
+  <p>
+    Proposer des vêtements confortables,
+    de qualité et accessibles.
+  </p>
+</section>
+
+<section id="contact">
+  <h2>Contact et commandes</h2>
+  <p>Merci de découvrir KIGNEL !</p>
+
+  <a class="bouton"
+  href="https://wa.me/2250700000000"
+  target="_blank">
+    Commander sur WhatsApp
+  </a>
+</section>
+
+<footer>
+  <h3>KIGNEL</h3>
+  <p>Le style qui te ressemble.</p>
+  <p>© 2026 KIGNEL - Tous droits réservés.</p>
+</footer>
+
+</body>
+</html>
